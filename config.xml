@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="JojoTv0001.JojoTV"
+        version="1.0.5"
+        viewmodes="fullscreen">
+  <tizen:application id="JojoTv0001.JojoTV" package="JojoTv0001" required_version="4.0"/>
+  <name>JOJO TV</name>
+  <description>Acervo, PPV e JOJO WATCH para Samsung Tizen</description>
+  <author>JOJO TV</author>
+  <icon src="icon.png"/>
+  <content src="index.html"/>
+  <tizen:privilege name="http://tizen.org/privilege/internet"/>
+  <tizen:privilege name="http://tizen.org/privilege/network.get"/>
+  <access origin="*" subdomains="true"/>
+  <tizen:allow-content-security-policy>*</tizen:allow-content-security-policy>
+  <tizen:setting screen-orientation="landscape" context-menu="enable"/>
+  <feature name="http://tizen.org/feature/screen.size.normal"/>
+</widget>
